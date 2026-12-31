@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahengin Frekansı | Abdulkadir Aksu Anadolu Lisesi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="top-bar">
+        <img src="okul-logo.jpg" alt="Okul Logosu" class="school-logo">
+        <div class="school-name">ABDULKADİR AKSU ANADOLU<br>LİSESİ MÜZİK KULÜBÜ</div>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-left">
+            <h1 class="main-title">AHENGİN<br>FREKANSI,,</h1>
+            <div class="intro-box">
+                <p>Her insanın kendine ait bir melodisi, her dönemin ruhunu taşıyan bir frekansı vardır. Farklı ritimlerin, unutulmaz melodilerin ve aynı şarkılarda buluşan genç yüreklerin durağına hoş geldiniz...</p>
+            </div>
+        </div>
+        <div class="hero-right">
+            <div class="hero-photo-wrapper">
+                <img src="ana-foto.jpeg" alt="Ahengin Frekansı Ekibi" class="hero-photo">
+                <span class="note-icon top-right">♪</span>
+                <span class="note-icon bottom-left">♫</span>
+            </div>
+            <a href="#" class="insta-link" target="_blank">@ahenginfrekansi</a>
+        </div>
+    </section>
+
+    <section class="activities-section">
+        <h2 class="section-title">PEKİ, NELER YAPTIK?</h2>
+        <div class="masonry-gallery">
+            <img src="etkinlik1.jpg" alt="Etkinlik 1">
+            <img src="etkinlik2.jpg" alt="Etkinlik 2">
+            
+            <button type="button" class="club-sticker" onclick="openModal('kulup')">
+                <span class="sticker-notes">♫ ♪ ♫</span>
+                <h3>AHENGİN<br>FREKANSI</h3>
+                <p>Müzik Kulübü</p>
+                <span class="tap-hint">Kulübümüz hakkında bilgiler için dokunun</span>
+            </button>
+
+            <img src="etkinlik3.jpg" alt="Etkinlik 3">
+            <img src="etkinlik4.jpg" alt="Etkinlik 4">
+            <img src="etkinlik5.jfif" alt="Etkinlik 5">
+        </div>
+        <div class="cta-box">
+            <p>Bunlar ve daha nice çalışmalarımıza ulaşmak, başka şarkılarda buluşmak için bizi takip edin!</p>
+            <span class="clef-icon">𝄞</span>
+        </div>
+    </section>
+
+    <section class="artists-section">
+        <h2 class="section-title">TÜRK<br>SANAT MÜZİĞİ SANATÇILARIMIZDAN BAZILARI</h2>
+        
+        <div class="cards-container">
+            <div class="artist-card">
+                <div class="avatar-ring">
+                    <img src="nese.jfif" alt="Neşe Karaböcek">
+                </div>
+                <h3>Neşe Karaböcek</h3>
+                <button type="button" class="about-btn" onclick="openModal('nese')">Hakkında</button>
+            </div>
+
+            <div class="artist-card">
+                <div class="avatar-ring">
+                    <img src="zeki.jfif" alt="Zeki Müren">
+                </div>
+                <h3>Zeki Müren</h3>
+                <button type="button" class="about-btn" onclick="openModal('zeki')">Hakkında</button>
+            </div>
+
+            <div class="artist-card">
+                <div class="avatar-ring">
+                    <img src="muzeyyen.jpg" alt="Müzeyyen Senar">
+                </div>
+                <h3>Müzeyyen Senar</h3>
+                <button type="button" class="about-btn" onclick="openModal('muzeyyen')">Hakkında</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="favorites-section">
+        <h2 class="section-title">SİZDEN GELEN “EN SEVİLENLER”</h2>
+        <p class="songs-hint">Dinlemek istediğiniz şarkının üzerine tıklayabilirsiniz</p>
+        <div class="songs-grid">
+            <div class="song-group">
+                <h4>PERMA</h4>
+                <a href="#" target="_blank" class="song-link">▶ Bugünlerde</a>
+                <a href="#" target="_blank" class="song-link">▶ Ah Güzelim</a>
+                <a href="#" target="_blank" class="song-link">▶ Bulamazsın</a>
+
+                <h4>GÖKHAN TÜRKMEN</h4>
+                <a href="#" target="_blank" class="song-link">▶ Buz</a>
+                <a href="#" target="_blank" class="song-link">▶ Ben Unuturum</a>
+                <a href="#" target="_blank" class="song-link">▶ Çatı Katı</a>
+
+                <h4>MÜSLÜM GÜRSES</h4>
+                <a href="#" target="_blank" class="song-link">▶ Bir Ömür Yetmez ki</a>
+                <a href="#" target="_blank" class="song-link">▶ Tutamıyorum Zamanı</a>
+            </div>
+
+            <div class="song-group">
+                <h4>YAŞLI AMCA</h4>
+                <a href="#" target="_blank" class="song-link">▶ Ve Ben</a>
+                <a href="#" target="_blank" class="song-link">▶ Kediler ve Şarkılar</a>
+
+                <h4>SANSAR SALVO</h4>
+                <a href="#" target="_blank" class="song-link">▶ Gariban</a>
+                <a href="#" target="_blank" class="song-link">▶ Bombalar Hedef Bulur</a>
+
+                <h4>CEM KARACA</h4>
+                <a href="#" target="_blank" class="song-link">▶ Islak Islak</a>
+
+                <h4>YILDIZ TİLBE</h4>
+                <a href="#" target="_blank" class="song-link">▶ Bende Kalmadı</a>
+            </div>
+
+            <div class="song-group">
+                <h4>DKTT</h4>
+                <a href="#" target="_blank" class="song-link">▶ Yapma Nolursun</a>
+
+                <h4>MOR VE ÖTESİ</h4>
+                <a href="#" target="_blank" class="song-link">▶ Cambaz</a>
+
+                <h4>ŞEBNEM FERAH</h4>
+                <a href="#" target="_blank" class="song-link">▶ Babam Oğlum</a>
+
+                <h4>SAKİLER</h4>
+                <a href="#" target="_blank" class="song-link">▶ Canıma Minnet</a>
+
+                <h4>SİMGE</h4>
+                <a href="#" target="_blank" class="song-link">▶ Üzülmedin mi?</a>
+            </div>
+
+            <div class="song-group">
+                <h4>ADAMLAR</h4>
+                <a href="#" target="_blank" class="song-link">▶ Mavi Ekran</a>
+
+                <h4>ŞEHİNŞAH</h4>
+                <a href="#" target="_blank" class="song-link">▶ Yaz Yağmuru</a>
+
+                <h4>ZEKİ ARKUN</h4>
+                <a href="#" target="_blank" class="song-link">▶ Ayrılıyoruz</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <a href="#" class="insta-link" target="_blank">Daha fazlası için takip etmeyi unutmayın!</a>
+    </footer>
+
+    <div id="artistModal" class="modal" onclick="closeModal(event)">
+        <div class="modal-content">
+            <span class="close-btn" onclick="forceCloseModal()">&times;</span>
+            <h2 id="modalTitle" style="margin-bottom: 12px;">Başlık</h2>
+            <p id="modalBio" style="line-height: 1.6;">Metin burada görünecek.</p>
+        </div>
+    </div>
+
+    <script>
+        const bios = {
+            kulup: {
+                title: "Ahengin Frekansı Müzik Kulübü",
+                text: "Okulumuz müzik öğretmenlerinden Arzu Kuvvetli'nin rehberliğinde kurulan Ahengin Frekansı; öğrencilerimizin ve genç yeteneklerimizin notalar ve ritimlerle bir araya geldiği, müziğin birleştirici gücüyle üretim yapıp sahne deneyimi kazandığı samimi bir paylaşım ortamı oluşturma amacına hizmet eder."
+            },
+            nese: {
+                title: "Neşe Karaböcek",
+                text: "Türk sanat müziği ve arabesk müziğin unutulmaz isimlerindendir. 'Artık Sevmeyeceğim' ve 'Kısmet' gibi eserleriyle milyonların gönlünde taht kurmuş, güçlü yorumuyla Türk müzik tarihine altın harflerle adını yazdırmıştır."
+            },
+            zeki: {
+                title: "Zeki Müren (Sanat Güneşi)",
+                text: "Türk sanat müziğinin en büyük icracılarından ve bestecilerindendir. Eşsiz Türkçesi, sahne zarafeti ve 'Şimdi Uzaklardasın', 'Elbet Bir Gün Buluşacağız' gibi ölümsüz eserleriyle 'Sanat Güneşi' unvanını kazanmıştır."
+            },
+            muzeyyen: {
+                title: "Müzeyyen Senar",
+                text: "Kendine has üslubu ve derin yorumuyla Türk sanat müziğine yön vermiştir. Mustafa Kemal Atatürk'ün de hayranlıkla dinlediği sanatçı, 'Benzemez Kimse Sana' ve 'Dalgalandım da Duruldum' gibi klasiklerle efsaneleşmiştir."
+            }
+        };
+
+        function openModal(k) {
+            document.getElementById('modalTitle').innerText = bios[k].title;
+            document.getElementById('modalBio').innerText = bios[k].text;
+            document.getElementById('artistModal').style.display = 'flex';
+        }
+
+        function forceCloseModal() {
+            document.getElementById('artistModal').style.display = 'none';
+        }
+
+        function closeModal(e) {
+            if (e.target.id === 'artistModal') forceCloseModal();
+        }
+
+        const igPath = [, "https://instagram.com", "/ahenginfrekansi/"].join("");
+        document.querySelectorAll('.insta-link').forEach(link => {
+            link.setAttribute('href', igPath);
+        });
+
+        const ytPath = [ "https://youtube.com", "/results?search_query="].join("");
+        document.querySelectorAll('.song-group').forEach(g => {
+            let a = "";
+            Array.from(g.children).forEach(el => {
+                if (el.tagName === 'H4') {
+                    a = el.innerText.trim();
+                } else if (el.classList.contains('song-link')) {
+                    const s = el.innerText.replace('▶', '').trim();
+                    el.setAttribute('href', ytPath + encodeURIComponent(a + " " + s));
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+

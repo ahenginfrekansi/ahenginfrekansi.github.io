@@ -1,0 +1,385 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f9b8c4;
+    font-family: 'Montserrat', sans-serif;
+    color: #111;
+    line-height: 1.5;
+}
+
+/* YENİ MODERN VE NET BAŞLIK STİLİ */
+.main-title, .section-title {
+    color: #141414;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: -0.5px;
+}
+
+.main-title {
+    font-size: 4rem;
+    line-height: 1.05;
+    margin-bottom: 22px;
+}
+
+.section-title {
+    font-size: 2.2rem;
+    text-align: center;
+    margin: 55px 0 30px;
+}
+
+/* Üst Logo Alanı */
+.top-bar {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 25px 5%;
+}
+
+.school-logo {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.school-name {
+    font-weight: 900;
+    font-size: 0.95rem;
+}
+
+/* Giriş Bölümü */
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 8% 40px;
+    gap: 40px;
+}
+
+.hero-left {
+    flex: 1;
+}
+
+.intro-box {
+    background-color: #ffffff;
+    border: 2px solid #111;
+    border-radius: 14px;
+    padding: 20px;
+    font-size: 0.95rem;
+    box-shadow: 4px 4px 0px #111;
+}
+
+.hero-right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.hero-photo-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 440px;
+}
+
+.hero-photo {
+    width: 100%;
+    border: 3px solid #111;
+    border-radius: 4px;
+    display: block;
+}
+
+.note-icon {
+    position: absolute;
+    font-size: 3.5rem;
+    color: #111;
+}
+.note-icon.top-right { top: -35px; right: -20px; }
+.note-icon.bottom-left { bottom: -25px; left: -25px; }
+
+.insta-link {
+    margin-top: 10px;
+    font-weight: 700;
+    color: #111;
+    text-decoration: none;
+}
+
+/* Kesilmeyen Galeri Düzeni */
+.activities-section {
+    padding: 20px 8%;
+}
+
+.masonry-gallery {
+    column-count: 3;
+    column-gap: 18px;
+}
+
+.masonry-gallery img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 18px;
+    border: 2px solid #111;
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: 3px 3px 0px #111;
+}
+
+/* Tıklanabilir Kulüp Kartı */
+.club-sticker {
+    display: block;
+    width: 100%;
+    font-family: 'Montserrat', sans-serif;
+    color: #111;
+    background: #ffffff;
+    border: 3px solid #111;
+    border-radius: 14px;
+    padding: 25px 20px;
+    text-align: center;
+    margin-bottom: 18px;
+    box-shadow: 4px 4px 0px #111;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.club-sticker:hover {
+    transform: translateY(-4px);
+}
+
+.club-sticker .sticker-notes {
+    font-size: 1.5rem;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.club-sticker h3 {
+    font-weight: 900;
+    font-size: 1.35rem;
+    line-height: 1.2;
+}
+
+.club-sticker p {
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-top: 6px;
+    background: #f9b8c4;
+    display: inline-block;
+    padding: 3px 12px;
+    border-radius: 20px;
+    border: 1.5px solid #111;
+}
+
+.club-sticker .tap-hint {
+    display: block;
+    font-size: 0.78rem;
+    font-weight: 600;
+    margin-top: 10px;
+    opacity: 0.85;
+}
+
+
+
+.cta-box {
+    background: #ffffff;
+    border: 2px solid #111;
+    border-radius: 14px;
+    padding: 20px 30px;
+    font-weight: 600;
+    text-align: center;
+    position: relative;
+    box-shadow: 4px 4px 0px #111;
+    margin-top: 10px;
+}
+
+.clef-icon {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 2.5rem;
+}
+
+/* Sanatçılar Bölümü */
+.artists-section {
+    padding: 20px 8%;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.artist-card {
+    background: #ffffff;
+    border: 2px solid #111;
+    border-radius: 12px;
+    width: 260px;
+    padding: 25px 20px;
+    text-align: center;
+    box-shadow: 4px 4px 0px #111;
+    transition: transform 0.2s;
+}
+
+.artist-card:hover {
+    transform: translateY(-5px);
+}
+
+.avatar-ring {
+    width: 130px;
+    height: 130px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    border: 3px solid #111;
+    overflow: hidden;
+}
+
+.avatar-ring img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.artist-card h3 {
+    margin-bottom: 15px;
+    font-size: 1.15rem;
+}
+
+.about-btn {
+    background-color: #ffffff;
+    border: 2px solid #f9b8c4;
+    padding: 8px 30px;
+    font-weight: 700;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.about-btn:hover {
+    background-color: #f9b8c4;
+}
+
+/* Tıklanabilir YouTube Şarkı Listesi */
+.favorites-section {
+    padding: 20px 8% 50px;
+}
+
+.songs-hint {
+    text-align: center;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-top: -18px;
+    margin-bottom: 25px;
+    opacity: 0.85;
+}
+
+.songs-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.song-group h4 {
+    font-weight: 900;
+    margin-top: 18px;
+    margin-bottom: 6px;
+    font-size: 0.95rem;
+}
+
+.song-link {
+    display: block;
+    color: #111;
+    text-decoration: none;
+    font-size: 0.88rem;
+    padding: 3px 6px;
+    border-radius: 6px;
+    transition: background 0.2s, transform 0.15s;
+}
+
+.song-link:hover {
+    background-color: #ffffff;
+    font-weight: 700;
+    transform: translateX(4px);
+}
+
+/* Footer */
+footer {
+    background-color: #ffffff;
+    border-top: 2px solid #111;
+    text-align: center;
+    padding: 18px;
+    font-weight: 700;
+}
+
+footer a {
+    color: #111;
+    text-decoration: none;
+}
+
+/* Açılır Pencere (Modal) */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 20px;
+}
+
+.modal-content {
+    background: #fff;
+    border: 3px solid #111;
+    border-radius: 15px;
+    padding: 30px;
+    max-width: 480px;
+    width: 100%;
+    position: relative;
+    box-shadow: 6px 6px 0px #111;
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px; right: 18px;
+    font-size: 1.8rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* TELEFON (MOBİL) UYUMLULUK */
+@media (max-width: 768px) {
+    .hero-section { flex-direction: column; }
+    .main-title { font-size: 2.6rem; }
+    .section-title { font-size: 1.6rem; padding: 0 10px; line-height: 1.3; }
+    .masonry-gallery { column-count: 1; }
+    
+    .songs-grid { 
+        grid-template-columns: repeat(2, 1fr); 
+        gap: 15px 14px;
+    }
+
+    .song-link {
+        display: flex;
+        align-items: flex-start;
+        gap: 5px;
+        font-size: 0.85rem;
+        line-height: 1.35;
+        padding: 4px 2px;
+    }
+
+    .cta-box {
+        padding: 20px 45px 20px 20px;
+    }
+}
+
+
+  
+
+
