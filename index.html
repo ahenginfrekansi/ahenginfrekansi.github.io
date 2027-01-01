@@ -325,15 +325,11 @@
         </div>
     </section>
    
-<footer style="width: 100%; margin: 0; left: 0; right: 0;">
-    <a href="#" class="insta-link" target="_blank">Daha fazlası için takip etmeyi unutmayın!</a>
-</footer>
+<footer>
+        <a href="#" class="insta-link" target="_blank">Daha fazlası için takip etmeyi unutmayın!</a>
+    </footer>
 
-
-
-
-
- <div id="artistModal" class="modal" onclick="closeModal(event)">
+    <div id="artistModal" class="modal" onclick="closeModal(event)">
         <div class="modal-content">
             <span class="close-btn" onclick="forceCloseModal()">&times;</span>
             <h2 id="modalTitle" style="margin-bottom: 12px;">Başlık</h2>
@@ -356,7 +352,7 @@
                 text: "Türk sanat müziğinin en büyük icracılarından ve bestecilerindendir. Eşsiz Türkçesi, sahne zarafeti ve 'Şimdi Uzaklardasın', 'Elbet Bir Gün Buluşacağız' gibi ölümsüz eserleriyle 'Sanat Güneşi' unvanını kazanmıştır."
             },
             muzeyyen: {
-                title: "Müzeyyen Senar",
+                title: "Müzeyyen Senar (Cumhuriyetin Divası)",
                 text: "Kendine has üslubu ve derin yorumuyla Türk sanat müziğine yön vermiştir. Mustafa Kemal Atatürk'ün de hayranlıkla dinlediği sanatçı, 'Benzemez Kimse Sana' ve 'Dalgalandım da Duruldum' gibi klasiklerle efsaneleşmiştir."
             }
         };
@@ -375,12 +371,12 @@
             if (e.target.id === 'artistModal') forceCloseModal();
         }
 
-        const igPath = [, "https://instagram.com", "/ahenginfrekansi/"].join("");
+        const igPath = ["https://", "https://instagram.com", "/ahenginfrekansi/"].join("");
         document.querySelectorAll('.insta-link').forEach(link => {
             link.setAttribute('href', igPath);
         });
 
-        const ytPath = [ "https://youtube.com", "/results?search_query="].join("");
+        const ytPath = ["https://", "https://youtube.com", "/results?search_query="].join("");
         document.querySelectorAll('.song-group').forEach(g => {
             let a = "";
             Array.from(g.children).forEach(el => {
@@ -393,13 +389,11 @@
             });
         });
     </script>
-
-</script> 
-<footer style="clear: both; width: 100%; margin-top: 60px; padding: 25px 15px; border-top: 1px solid rgba(0,0,0,0.12); text-align: center; font-size: 0.9rem; opacity: 0.85; box-sizing: border-box;">
+   <footer style="clear: both; width: 100%; margin-top: 60px; padding: 25px 15px; border-top: 1px solid rgba(0,0,0,0.12); text-align: center; font-size: 0.9rem; opacity: 0.85; box-sizing: border-box;">
   <p style="margin: 0 0 6px 0;">© 2026 Abdülkadir Aksu Anadolu Lisesi — <strong>Ahengin Frekansı Müzik Kulübü</strong></p>
-  <p style="margin: 0; font-size: 0.85rem;">Tasarım &amp; Geliştirme: <strong>Adın Soyadın</strong> 🎵</p>
+  <p style="margin: 0; font-size: 0.85rem;">Tasarım &amp; Geliştirme: <strong>Betül DURMAZ</strong> 🎵</p>
 </footer>
-
+</script>
+   
 </body>
 </html>
-
